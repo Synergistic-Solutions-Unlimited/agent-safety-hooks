@@ -1,0 +1,21 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 /path/to/agent-safety-hooks/hooks/no_sound_guard.py --config /path/to/guards.json",
+            "timeout": 10
+          },
+          {
+            "type": "command",
+            "command": "python3 /path/to/agent-safety-hooks/hooks/env_dump_guard.py --config /path/to/guards.json",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

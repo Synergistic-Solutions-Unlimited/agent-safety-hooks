@@ -1,0 +1,28 @@
+{
+  "no-sound-guard": {
+    "sound_commands": ["afplay", "say", "play", "ffplay", "mpg123", "mpg321", "mpv", "vlc", "cvlc", "mplayer", "aplay", "paplay", "pw-play", "espeak", "espeak-ng", "spd-say"],
+    "media_extensions": ["mp3", "wav", "aif", "aiff", "m4a", "caf", "aac", "flac", "ogg", "opus", "mp4", "m4v", "mov", "mkv", "webm"],
+    "on_unreadable": "allow"
+  },
+  "focus-steal-guard": {
+    "input_commands": ["cliclick", "xdotool"],
+    "window_commands": ["xed", "code", "subl", "mate", "zed"],
+    "on_unreadable": "allow"
+  },
+  "env-dump-guard": {
+    "secret_name_pattern": "TOKEN|SECRET|PASSW|CREDENTIAL|PRIVATE|COOKIE|(?:^|_)(?:KEY|APIKEY|AUTH|PASS|DSN)(?:_|$)",
+    "allowed_names": [],
+    "on_unreadable": "allow"
+  },
+  "wait-loop-guard": {
+    "max_sleep_seconds": 30,
+    "max_wait_seconds": 600,
+    "allow_background": true,
+    "on_unreadable": "allow"
+  },
+  "test-gate": {
+    "suite_paths": [".", "test", "tests", "Tests", "__tests__", "spec", "src", "e2e"],
+    "skip_runners": [],
+    "on_unreadable": "allow"
+  }
+}
